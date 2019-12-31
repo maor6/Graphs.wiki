@@ -4,6 +4,7 @@
 1. algorithm to chack if a given graph is strong connected.
 2. to find the "cheapest" way between 2 nodes.
 3. to find a relatively short path which visit each node in the targets List.
+
 in addition, the program show the graph and the results of the alogorithms in a graphical window to make the use in the progrem easier.
 
 **build and test**
