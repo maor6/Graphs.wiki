@@ -1,1 +1,1 @@
-* [Home]
+* [Home](https://github.com/maor6/Graphs/wiki)
