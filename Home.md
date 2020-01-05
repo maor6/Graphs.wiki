@@ -5,7 +5,7 @@
 2. to find the "cheapest" way between 2 nodes.
 3. to find a relatively short path which visit each node in the targets List.
 
-in addition, the program show the graph and the results of the alogorithms in a graphical window to make the use in the progrem easier.
+in addition, the program allows to show the graph in a graphical window, to save or load graphs and to run algorithms and show the results in the window to make the use in the progrem simple and easier.
 
 **build and test**
 
