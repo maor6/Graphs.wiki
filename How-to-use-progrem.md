@@ -27,6 +27,8 @@ To show the graphs and the resault of the algorithms , we use StdDraw and the cl
 you can save graph, load another, or run the algorithms in a pressing a button. 
 the graph will be displayed in a simple and easy way.
 
+**More-**
+
 The program include more packeges:
 Tests- we use Junit in our tests for test and review all the functions in the program- optimally.
 utils-contains auiliary classes for the program , and StdDraw class for the graphical window.
