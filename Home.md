@@ -1,7 +1,7 @@
 **Welcome to the Graphs wiki!**
 
 **Graphs** is a java program that represent a directional weighted graph and supports running algorithms on graphs such as:
-1. algorithm to chack if a given graph is strong connected.
+1. algorithm to check if a given graph is strong connected.
 2. to find the "cheapest" way between 2 nodes.
 3. to find a relatively short path which visit each node in the targets List.
 
