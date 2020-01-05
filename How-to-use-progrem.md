@@ -16,7 +16,7 @@ Graph_Algo class that implements the interface "graph_algorithms" and consist of
 
 1. save graph.
 2. load graph.
-3. chack if the graph is strongly connected.
+3. check if the graph is strongly connected.
 4. find the shortest path between 2 nodes and the cost of it.
 5. find the relatively short path which visit each node in a targets List.
 6. deep copy of graph - used for the algorithms (for not to change the originl graph).
