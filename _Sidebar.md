@@ -2,4 +2,4 @@
 
 **project information**
 
-*[How to use]
+*[How to use](https://github.com/maor6/Graphs/wiki/How-to-use-progrem)
